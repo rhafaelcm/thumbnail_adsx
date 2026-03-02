@@ -1,0 +1,4 @@
+[Thumbnailer Entry]
+TryExec=/usr/bin/adsx-thumbnailer.sh
+Exec=/usr/bin/adsx-thumbnailer.sh %i %o %s
+MimeType=application/x-adsx;
